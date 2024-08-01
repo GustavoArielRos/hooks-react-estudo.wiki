@@ -12,3 +12,7 @@
 * para mexer no seu valor é necessário usar o atributo "current"
 
 ![image](https://github.com/user-attachments/assets/3e8c79fc-7b23-4a90-8e79-0d88786e47e3)
+
+# useRef
+
+![image](https://github.com/user-attachments/assets/fc13d364-6e32-41ff-bfe7-8828251f7eed)
